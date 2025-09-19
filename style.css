@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ol{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: aquamarine;
+}
+ ol{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(177, 13, 38);}
+ol li{
+    float: left;
+    border-right:1px solid #ffffff;}    
+ol li a{
+    display: block;
+    color: rgb(17, 62, 197);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;} 
+    
+ol li a {
+    display: inline-block; /* Garantir que o link seja um bloco, para aplicar transformações e efeitos */
+    position: relative; /* Necessário para o efeito de borda */
+    padding: 10px 15px; /* Espaçamento ao redor do texto */
+    text-decoration: none; /* Remover a sublinha padrão */
+    transition: all 0.3s ease; /* Transição suave para todos os efeitos */
+}
+
+ol li a {
+    display: inline-block; /* Garantir que o link seja um bloco, para aplicar transformações e efeitos */
+    position: relative; /* Necessário para o efeito de borda */
+    padding: 10px 15px; /* Espaçamento ao redor do texto */
+    text-decoration: none; /* Remover a sublinha padrão */
+    transition: all 0.4s ease; /* Transição suave para todos os efeitos */
+    color: rgb(68, 21, 224); /* Cor inicial do texto */
+}
+
+ol li a::before {
+    content: ''; /* Criar um pseudo-elemento para borda animada */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    background: linear-gradient(135deg, rgb(68, 21, 224), rgb(7, 245, 75));
+    background-size: 400% 400%;
+    z-index: -1;
+    transition: all 0.4s ease; /* Transição para o efeito de borda */
+}
+
+ol li a:hover::before {
+    background-position: 100% 0; /* Animação de movimento da borda */
+}
+
+ol li a {
+    display: inline-block; /* Garantir que o link seja um bloco, para aplicar transformações e efeitos */
+    position: relative; /* Necessário para o efeito de borda */
+    padding: 10px 15px; /* Espaçamento ao redor do texto */
+    text-decoration: none; /* Remover a sublinha padrão */
+    transition: all 0.4s ease; /* Transição suave para todos os efeitos */
+    color: rgb(68, 21, 224); /* Cor inicial do texto */
+    font-weight: normal;
+}
+
+/* Efeito de ondulação da borda */
+ol li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    background: linear-gradient(135deg, rgb(68, 21, 224), rgb(7, 245, 75));
+    background-size: 400% 400%;
+    z-index: -1;
+    transition: all 0.4s ease;
+}
+
+ol li a:hover::before {
+    background-position: 100% 0; /* Animação da borda */
+    animation: wave 1.5s infinite ease-in-out; /* Efeito de ondulação */
+}
+
+/* Animação de ondulação da borda */
+@keyframes wave {
+    0% { transform: scaleX(1) scaleY(1); }
+    50% { transform: scaleX(1.1) scaleY(1.2); }
+    100% { transform: scaleX(1) scaleY(1); }
+}
+
+ol li a:hover{
+    background-color: rgb(68, 21, 224);
+    color: rgb(7, 245, 75);
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    }  
+#banner img{
+    width: 50%;
+    height: 600px
+
+    
+    
+    }
+    
